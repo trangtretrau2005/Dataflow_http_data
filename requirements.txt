@@ -1,0 +1,21 @@
+# --- Core Libraries ---
+pandas
+numpy
+matplotlib
+# --- API Backend (FastAPI) ---
+fastapi
+uvicorn
+pydantic
+
+# --- Dashboard Frontend (Streamlit) ---
+streamlit
+requests
+plotly
+
+# --- Machine Learning Models ---
+prophet
+xgboost
+scikit-learn
+
+# --- Utilities ---
+joblib
